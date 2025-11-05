@@ -1,0 +1,24 @@
+.blue{
+text-decoration-line:overline;
+text-transform: inherit;
+color: rgb(238, 209, 26);
+
+}
+body{
+    background-image: url("OIP2.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-attachment: fixed;
+    
+}
+.p{
+    color: azure;
+}
+.viol a{
+text-decoration: none;
+color: rgb(16, 19, 10);
+font-size: 30px;
+
+
+
+}

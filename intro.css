@@ -1,0 +1,32 @@
+.black a{
+    text-decoration: none;
+    font-size: 50px;
+    color: aquamarine;
+}
+
+body {
+    display: flex;
+    justify-content: center; 
+    align-items: center;      
+    height: 100vh;            
+    margin: 0;
+    background-image: url("pexels-pixabay-531880.jpg");
+    color: rgb(17, 23, 18);
+    font-size: 25px;
+}
+
+div {
+    text-align: center;       
+}
+input{
+    box-sizing: 100px;
+    border-radius: 20px;
+    text-align: center;
+    
+    
+}
+textarea{
+    border-radius: 20px;
+    text-align: center;
+    
+}

@@ -1,0 +1,14 @@
+
+
+body {
+  background-image: url("pexels-pixabay-531880.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+}
+.bla a{
+    text-decoration: none;
+    color: rgb(165, 157, 42);
+    font-size: 30px;
+}
